@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "product": "siteworks",
+      "guid": "3c00cfe9-960a-4f39-a71c-b3d6b83889fe",
+      "version": "0.1.12-beta.1",
+      "channel": "beta",
+      "minimum_max": 2026,
+      "maximum_max": 2027,
+      "asset": "siteworks-0.1.12-beta.1.mzp.enc",
+      "size": 25321531,
+      "digest": "ffe2856e18af77a4e2c09f6963f4c08561df99b3e07bef1b5cdf6111013ceb26",
+      "url": "https://github.com/wanimation/wanimation-releases/releases/download/siteworks-v0.1.12-beta.1/siteworks-0.1.12-beta.1.mzp.enc"
+    }
+  ]
+}
